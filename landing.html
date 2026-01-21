@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Panto</title>
+</head>
+
+<body class="bg-[#0B0F14] font-[Gilroy]">
+    <!-- FULL SCREEN HERO -->
+    <section
+        class="relative min-h-screen w-full overflow-hidden bg-cover bg-center bg-[url('https://res.cloudinary.com/madinatul-quran/image/upload/v1768355041/Rectangle_1441_evtxum.png')]">
+        <!-- overlay -->
+        <!-- <div class="absolute inset-0 bg-black/25"></div> -->
+
+        <!-- Wrapper content -->
+        <div class="relative z-10 mx-auto w-full max-w-300 px-10 pt-9 text-white">
+            <!-- NAVBAR -->
+            <header class="flex items-center justify-between">
+                <div class="text-[22px] font-semibold tracking-wide">Panto</div>
+
+                <nav class="flex items-center gap-10 text-[14px] text-white/85">
+                    <a href="#" class="flex items-center gap-2 hover:text-white">
+                        <span>Furniture</span>
+                        <svg class="h-4 w-4 opacity-80" viewBox="0 0 24 24" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                    <a href="#" class="hover:text-white">Shop</a>
+                    <a href="#" class="hover:text-white">About Us</a>
+                    <a href="#" class="hover:text-white">Contact</a>
+                </nav>
+
+                <div class="relative">
+                    <button class="flex h-10 w-10 items-center justify-center rounded-full hover:bg-white/5"
+                        aria-label="Cart">
+                        <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M6.5 9.5H20L18.7 16.2C18.5 17.2 17.6 18 16.6 18H9.1C8.1 18 7.2 17.2 7 16.2L5.6 7.8C5.4 6.8 4.5 6 3.5 6H2.5"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </button>
+
+                    <div
+                        class="absolute -right-1 -top-1 flex h-4.5 min-w-4.5 items-center justify-center rounded-full bg-[#F59E0B] px-[5px] text-[11px] font-semibold text-white">
+                        0
+                    </div>
+                </div>
+            </header>
+
+            <!-- HERO TEXT -->
+            <section class="mt-27.5 flex flex-col items-center text-center">
+                <h1 class="max-w-230 text-[56px] font-bold leading-[1.08] tracking-[-0.02em]">
+                    Make Your Interior More<br />
+                    Minimalistic &amp; Modern
+                </h1>
+
+                <p class="mt-5 max-w-[610px] text-[16px] leading-[1.8] text-white/65">
+                    Turn your room with panto into a lot more minimalist<br />
+                    and modern with ease and speed
+                </p>
+
+                <!-- Search -->
+                <div
+                    class="mt-8 flex h-13.5 w-97.5 items-center rounded-full border border-white/20 bg-white/15 pl-4.5 pr-2 backdrop-blur-md">
+                    <input class="w-full bg-transparent text-[14px] text-white placeholder:text-white/55 outline-none"
+                        placeholder="Search furniture" type="text" />
+
+                    <button
+                        class="ml-2.5 flex h-10 w-10 items-center justify-center rounded-full bg-[#F59E0B]"
+                        aria-label="Search">
+                        <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M11 19C15.4183 19 19 15.4183 19 11C19 6.58172 15.4183 3 11 3C6.58172 3 3 6.58172 3 11C3 15.4183 6.58172 19 11 19Z"
+                                stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M21 21L16.65 16.65" stroke="white" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                </div>
+            </section>
+        </div>
+
+        <!-- Bottom fade -->
+        <div class="absolute bottom-0 left-0 right-0 h-40 bg-linear-to-t from-white/55 to-transparent"></div>
+    </section>
+
+    <!-- Vite entry -->
+    <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

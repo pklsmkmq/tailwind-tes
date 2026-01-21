@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Best Selling Product</title>
+</head>
+
+<body class="bg-white">
+    <section class="py-16">
+        <div class="mx-auto max-w-6xl px-4">
+            <!-- Title -->
+            <h2 class="text-center text-3xl font-semibold text-gray-900">
+                Best Selling Product
+            </h2>
+
+            <!-- Tabs (NO JS) -->
+            <div class="mt-6 flex justify-center">
+                <div class="inline-flex rounded-full bg-gray-100 p-1">
+                    <!-- Chair -->
+                    <input class="peer/chair sr-only" type="radio" name="tab" id="tab-chair" checked />
+                    <label for="tab-chair" class="cursor-pointer rounded-full px-4 py-2 text-sm transition
+                     text-gray-500 hover:text-gray-700
+                     peer-checked/chair:bg-white peer-checked/chair:text-gray-900 peer-checked/chair:shadow-sm">
+                        Chair
+                    </label>
+
+                    <!-- Beds -->
+                    <input class="peer/beds sr-only" type="radio" name="tab" id="tab-beds" />
+                    <label for="tab-beds" class="cursor-pointer rounded-full px-4 py-2 text-sm transition
+                     text-gray-500 hover:text-gray-700
+                     peer-checked/beds:bg-white peer-checked/beds:text-gray-900 peer-checked/beds:shadow-sm">
+                        Beds
+                    </label>
+
+                    <!-- Sofa -->
+                    <input class="peer/sofa sr-only" type="radio" name="tab" id="tab-sofa" />
+                    <label for="tab-sofa" class="cursor-pointer rounded-full px-4 py-2 text-sm transition
+                     text-gray-500 hover:text-gray-700
+                     peer-checked/sofa:bg-white peer-checked/sofa:text-gray-900 peer-checked/sofa:shadow-sm">
+                        Sofa
+                    </label>
+
+                    <!-- Lamp -->
+                    <input class="peer/lamp sr-only" type="radio" name="tab" id="tab-lamp" />
+                    <label for="tab-lamp" class="cursor-pointer rounded-full px-4 py-2 text-sm transition
+                     text-gray-500 hover:text-gray-700
+                     peer-checked/lamp:bg-white peer-checked/lamp:text-gray-900 peer-checked/lamp:shadow-sm">
+                        Lamp
+                    </label>
+                </div>
+            </div>
+
+            <!-- Carousel -->
+            <div class="relative mt-12">
+                <!-- Left Arrow -->
+                <button
+                    class="js-prev absolute left-0 top-1/2 z-10 -translate-x-1/2 -translate-y-1/2 rounded-full bg-white p-3 shadow hover:bg-gray-50"
+                    aria-label="prev">
+                    ←
+                </button>
+
+                <!-- Right Arrow -->
+                <button
+                    class="js-next absolute right-0 top-1/2 z-10 -translate-y-1/2 translate-x-1/2 rounded-full bg-white p-3 shadow hover:bg-gray-50"
+                    aria-label="next">
+                    →
+                </button>
+
+                <!-- Swiper container -->
+                <div class="swiper">
+                    <div class="swiper-wrapper">
+                        <!-- Slide 1 -->
+                        <div class="swiper-slide h-auto">
+                            <article class="rounded-2xl bg-white shadow-sm ring-1 ring-gray-100">
+                                <div class="p-4">
+                                    <div class="aspect-4/3 overflow-hidden rounded-2xl bg-gray-50">
+                                        <img src="https://images.unsplash.com/photo-1582582621959-48d27397dcf1?auto=format&fit=crop&w=900&q=80"
+                                            class="h-full w-full object-cover" alt="Sakarias Armchair" loading="lazy" />
+                                    </div>
+                                </div>
+                                <div class="px-5 pb-5">
+                                    <p class="text-xs text-gray-400">Chair</p>
+                                    <h3 class="mt-1 text-base font-semibold text-gray-900">
+                                        Sakarias Armchair
+                                    </h3>
+                                    <div class="mt-2 flex gap-1 text-amber-400">
+                                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                                    </div>
+                                    <div class="mt-5 flex items-center justify-between">
+                                        <p class="text-base font-semibold text-gray-900">$392</p>
+                                        <button
+                                            class="grid h-10 w-10 place-items-center rounded-full bg-slate-900 text-white hover:bg-slate-800"
+                                            aria-label="Add">
+                                            +
+                                        </button>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+
+                        <!-- Slide 2 -->
+                        <div class="swiper-slide h-auto">
+                            <article class="rounded-2xl bg-white shadow-sm ring-1 ring-gray-100">
+                                <div class="p-4">
+                                    <div class="aspect-4/3verflow-hidden rounded-2xl bg-gray-50">
+                                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=900&q=80"
+                                            class="h-full w-full object-cover" alt="Baltsar Chair" loading="lazy" />
+                                    </div>
+                                </div>
+                                <div class="px-5 pb-5">
+                                    <p class="text-xs text-gray-400">Chair</p>
+                                    <h3 class="mt-1 text-base font-semibold text-gray-900">
+                                        Baltsar Chair
+                                    </h3>
+                                    <div class="mt-2 flex gap-1">
+                                        <span class="text-amber-400">★</span><span class="text-amber-400">★</span>
+                                        <span class="text-amber-400">★</span><span class="text-amber-400">★</span>
+                                        <span class="text-gray-200">★</span>
+                                    </div>
+                                    <div class="mt-5 flex items-center justify-between">
+                                        <p class="text-base font-semibold text-gray-900">$299</p>
+                                        <button
+                                            class="grid h-10 w-10 place-items-center rounded-full bg-slate-900 text-white hover:bg-slate-800"
+                                            aria-label="Add">
+                                            +
+                                        </button>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+
+                        <!-- Slide 3 -->
+                        <div class="swiper-slide h-auto">
+                            <article class="rounded-2xl bg-white shadow-sm ring-1 ring-gray-100">
+                                <div class="p-4">
+                                    <div class="aspect-4/3 overflow-hidden rounded-2xl bg-gray-50">
+                                        <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80"
+                                            class="h-full w-full object-cover" alt="Anjay Chair" loading="lazy" />
+                                    </div>
+                                </div>
+                                <div class="px-5 pb-5">
+                                    <p class="text-xs text-gray-400">Chair</p>
+                                    <h3 class="mt-1 text-base font-semibold text-gray-900">
+                                        Anjay Chair
+                                    </h3>
+                                    <div class="mt-2 flex gap-1 text-amber-400">
+                                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                                    </div>
+                                    <div class="mt-5 flex items-center justify-between">
+                                        <p class="text-base font-semibold text-gray-900">$519</p>
+                                        <button
+                                            class="grid h-10 w-10 place-items-center rounded-full bg-slate-900 text-white hover:bg-slate-800"
+                                            aria-label="Add">
+                                            +
+                                        </button>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+
+                        <!-- Slide 4 -->
+                        <div class="swiper-slide h-auto">
+                            <article class="rounded-2xl bg-white shadow-sm ring-1 ring-gray-100">
+                                <div class="p-4">
+                                    <div class="aspect-4/3 overflow-hidden rounded-2xl bg-gray-50">
+                                        <img src="https://images.unsplash.com/photo-1567016520496-0cb37d2f0b20?auto=format&fit=crop&w=900&q=80"
+                                            class="h-full w-full object-cover" alt="Nyantuy Chair" loading="lazy" />
+                                    </div>
+                                </div>
+                                <div class="px-5 pb-5">
+                                    <p class="text-xs text-gray-400">Chair</p>
+                                    <h3 class="mt-1 text-base font-semibold text-gray-900">
+                                        Nyantuy Chair
+                                    </h3>
+                                    <div class="mt-2 flex gap-1">
+                                        <span class="text-amber-400">★</span><span class="text-amber-400">★</span>
+                                        <span class="text-amber-400">★</span><span class="text-amber-400">★</span>
+                                        <span class="text-gray-200">★</span>
+                                    </div>
+                                    <div class="mt-5 flex items-center justify-between">
+                                        <p class="text-base font-semibold text-gray-900">$921</p>
+                                        <button
+                                            class="grid h-10 w-10 place-items-center rounded-full bg-slate-900 text-white hover:bg-slate-800"
+                                            aria-label="Add">
+                                            +
+                                        </button>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+
+                        <!-- Tambahin slide lagi kalau mau -->
+                        <div class="swiper-slide h-auto">
+                            <article class="rounded-2xl bg-white shadow-sm ring-1 ring-gray-100">
+                                <div class="p-4">
+                                    <div class="aspect-4/3 overflow-hidden rounded-2xl bg-gray-50">
+                                        <img src="https://images.unsplash.com/photo-1540574163026-643ea20ade25?auto=format&fit=crop&w=900&q=80"
+                                            class="h-full w-full object-cover" alt="Extra Product" loading="lazy" />
+                                    </div>
+                                </div>
+                                <div class="px-5 pb-5">
+                                    <p class="text-xs text-gray-400">Chair</p>
+                                    <h3 class="mt-1 text-base font-semibold text-gray-900">
+                                        Extra Chair
+                                    </h3>
+                                    <div class="mt-2 flex gap-1 text-amber-400">
+                                        <span>★</span><span>★</span><span>★</span><span>★</span><span
+                                            class="text-gray-200">★</span>
+                                    </div>
+                                    <div class="mt-5 flex items-center justify-between">
+                                        <p class="text-base font-semibold text-gray-900">$410</p>
+                                        <button
+                                            class="grid h-10 w-10 place-items-center rounded-full bg-slate-900 text-white hover:bg-slate-800"
+                                            aria-label="Add">
+                                            +
+                                        </button>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- View All -->
+            <div class="mt-10 flex justify-center">
+                <a href="#"
+                    class="inline-flex items-center gap-2 text-sm font-medium text-orange-500 hover:text-orange-600">
+                    View All <span aria-hidden>→</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
